@@ -7,7 +7,7 @@ from openai import OpenAI
 # ------------------------------------------
 # OPENAI API SETUP
 # ------------------------------------------
-openai_api_key = "YOUR API KEY HERE"   # <<< PUT YOUR KEY HERE
+openai_api_key = "HI"   # <<< PUT YOUR KEY HERE
 client = OpenAI(api_key=openai_api_key)
 
 recognizer = sr.Recognizer()
