@@ -94,7 +94,7 @@ python --version
 
 # 📦 Installation
 
-## 1. Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/Vishal77-git/ViBot
@@ -103,61 +103,12 @@ cd ViBot
 
 ---
 
-## Option A — Install All Dependencies (Recommended)
+## Install All Dependencies
 
 Install everything at once using the provided `requirements.txt`:
 
 ```bash
 pip install -r requirements.txt
-```
-
----
-
-## Option B — Install Dependencies Individually
-
-If you prefer to install packages one by one:
-
-```bash
-pip install openai
-pip install pyttsx3
-pip install SpeechRecognition
-```
-
-### Install PyAudio (Windows)
-
-PyAudio usually cannot be installed directly using pip.
-
-1. Check your Python version:
-
-```bash
-python --version
-```
-
-2. Download the matching wheel file from:
-
-https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio
-
-Example:
-
-```
-PyAudio-0.2.14-cp311-cp311-win_amd64.whl
-```
-
-3. Install it:
-
-```bash
-pip install PyAudio-0.2.14-cp311-cp311-win_amd64.whl
-```
-
----
-
-## Tkinter
-
-- **Windows/macOS:** Already included with Python.
-- **Linux:**
-
-```bash
-sudo apt install python3-tk
 ```
 
 ---
