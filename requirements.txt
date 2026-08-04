@@ -1,0 +1,7 @@
+# ViBot Dependencies
+# Recommended Python Version: 3.10 or 3.11
+
+openai>=1.0.0
+SpeechRecognition==3.10.0
+PyAudio==0.2.14
+pyttsx3==2.99
